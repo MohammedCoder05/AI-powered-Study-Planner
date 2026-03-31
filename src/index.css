@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-main: "Inter", sans-serif;
+}
+
+body {
+  @apply bg-zinc-950 text-zinc-100 antialiased min-h-screen overflow-x-hidden;
+  font-family: var(--font-main);
+  color-scheme: dark;
+}
